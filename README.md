@@ -9,6 +9,10 @@
 
 基于 Model Context Protocol (MCP) 的 MySQL 数据库管理工具，让您能够通过 AI 助手（如 Claude）执行各种数据库操作，无需手动编写 SQL 语句。
 
+<a href="https://glama.ai/mcp/servers/@pickstar-2002/mysql-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@pickstar-2002/mysql-mcp/badge" alt="MySQL Server MCP server" />
+</a>
+
 ## ✨ 功能特性
 
 ### 🔗 连接管理
